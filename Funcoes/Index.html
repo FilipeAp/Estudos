@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercicio de Funções</title>
+</head>
+<body>
+    <script>
+        function calcularMedia(a, b, c){
+            let resultado
+            resultado = (a+b+c)/3
+            return document.write("A média do usuário é: " + resultado.toFixed(2))
+        }
+
+        let nota1 = parseFloat(prompt("Insira a 1° nota do usuário: \n"))
+        let nota2 = parseFloat(prompt("Insira a 2° nota do usuário: \n"))
+        let nota3 = parseFloat(prompt("Insira a 3° nota do usuário: \n"))
+
+        let media = calcularMedia(nota1, nota2, nota3)
+    </script>
+</body>
+</html>
